@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.1](https://github.com/Olensys/terraform-aws-alb/compare/v1.1.0...v1.1.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* **examples:** request an EC P-384 test certificate ([#10](https://github.com/Olensys/terraform-aws-alb/issues/10)) ([28271a8](https://github.com/Olensys/terraform-aws-alb/commit/28271a849a251bce04921844d340e8a839576d6c))
+* tag the minimal example's load balancer through the naming module ([#8](https://github.com/Olensys/terraform-aws-alb/issues/8)) ([2bedaf8](https://github.com/Olensys/terraform-aws-alb/commit/2bedaf8c1b26ace2c6fb3a46685c840e64298a1b))
+
 ## [1.1.0](https://github.com/Olensys/terraform-aws-alb/compare/v1.0.3...v1.1.0) (2026-10-29)
 
 
