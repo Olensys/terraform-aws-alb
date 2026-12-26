@@ -39,7 +39,7 @@ provider "cloudflare" {}
 resource "aws_acm_certificate" "alb" {
   domain_name       = "alb.${var.zone_domain}"
   validation_method = "DNS"
-  key_algorithm     = "EC_prime256v1"
+  key_algorithm     = "EC_secp384r1"
 
   lifecycle {
     create_before_destroy = true
